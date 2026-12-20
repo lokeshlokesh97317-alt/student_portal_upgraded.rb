@@ -3,7 +3,7 @@ require 'cgi'
 require 'json'
 require 'fileutils'
 cgi = CGI.new
-DATA_FILE = '/data/data/com.termux/files/usr/var/student_portal.json'
+DATA_FILE = '/tmp/student_portal.json'
 FileUtils.mkdir_p(File.dirname(DATA_FILE))
 
 def load_students
